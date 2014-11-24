@@ -1,5 +1,13 @@
 This site is a great-work-in-progress. Here are some notes about ideas, direction, long-term vision...
 
+### Project principles
+
+Some principles that will help guide design, UX and implementation decisions. 
+
+* Independence
+* Openness
+* 
+
 ### UX ideas
 
 * Browse projects per category: NGOs, Software, Crowdfundings...
