@@ -4,9 +4,8 @@ This site is a great-work-in-progress. Here are some notes about ideas, directio
 
 Some principles that will help guide design, UX and implementation decisions. 
 
-* Independence
-* Openness
-* 
+* **Independence**: no dependencies towards commercial entities (software, login providers...). 
+* **Openness**: code and data will be open and accesible and reusable. 
 
 ### UX ideas
 
