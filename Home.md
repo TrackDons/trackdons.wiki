@@ -1,6 +1,11 @@
 This site is a great-work-in-progress. Here are some notes about ideas, direction, long-term vision...
 
-### Project principles
+### What type of projects might be tracked in TrackDons? 
+
+* Projects that contribute to the greater good (ie. a NGO doing humanitarian good, Wikipedia...)
+* Projects that support the economic freedom of individuals 
+
+### Project meta-principles
 
 Some principles that will help guide design, UX and implementation decisions. 
 
