@@ -20,6 +20,7 @@ As per [#27](https://github.com/furilo/trackdons/issues/27) we are going to star
 - Token activation
   - When user receives invite, clicks on link: invitations/CODE
   - Controller reads CODE, check it exists, if ok, show standard sign up form
+  - When user signs up, remove token from signup_invitation_tokens
 - Sign up action
   - Add filter, only available to people with invitation code
 
@@ -31,8 +32,8 @@ As per [#27](https://github.com/furilo/trackdons/issues/27) we are going to star
   - available_invitations 
 - signup_invitation_tokens
   - token
-  - inviter_user_id
-  - 
+  - user_id
+
 
 ### Questions to answer
 
@@ -40,10 +41,7 @@ As per [#27](https://github.com/furilo/trackdons/issues/27) we are going to star
   - user starts with 0
   - 1 new invite per 5 [[karma points]]
 
-
-
-
-tasks:
+### Background Tasks:
 
 - after user creation
 
