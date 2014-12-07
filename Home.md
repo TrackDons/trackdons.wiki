@@ -1,6 +1,6 @@
 This site is a great-work-in-progress. Here are some notes about ideas, direction, long-term vision...
 
-See [Changelog] for weekly updates.
+See [[Changelog]] for weekly updates.
 
 ### What type of projects might be tracked in TrackDons? 
 
