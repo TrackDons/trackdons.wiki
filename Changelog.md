@@ -1,4 +1,4 @@
-Weekly notes of projects activity. To consume along [[Roadmap]]
+Weekly notes of project's activity. To consume along [[Roadmap]]
 
 ### 2014-12-07
 
