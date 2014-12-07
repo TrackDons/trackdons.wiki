@@ -2,7 +2,7 @@ Weekly notes of projects activity. To consume along [[Roadmap]]
 
 ### 2014-12-07
 
-* Fernando starts his contributions with [#46 Housecleaning]() and finishing [#45 Mina deploy] started by Álvaro: we have a nascent production environment and the first real donation is recorded: http://en.trackdons.org/donations/1
+* Fernando starts his contributions with [#46 Housecleaning](https://github.com/furilo/trackdons/pull/46) and finishing [#45 Mina deploy](https://github.com/furilo/trackdons/pull/45) started by Álvaro: we have a nascent production environment and the first real donation is recorded: http://en.trackdons.org/donations/1
 * Jorge creates a [permalink page for donation](https://github.com/furilo/trackdons/pull/37) and [fixes some problems with JS](https://github.com/furilo/trackdons/pull/41)
 * Some more work towards [responsiveness](https://github.com/furilo/trackdons/pull/42)
 
