@@ -1,5 +1,16 @@
 Weekly notes of project's activity. To consume along [[Roadmap]]
 
+### 2015-01-04
+
+* Almost a month without updates, sorry ;) Lets start the new year properly! 
+* We have just released the [feature to be able to invite friends](https://github.com/furilo/trackdons/pull/60). This will be the way to let users in for the time being: only people that is know by other members, so that we grow slowly but with solid foundations (thats the theory, lets see what the reality is). The idea is to start handing invitations very soon.
+* Now you can [edit and remove a donation](https://github.com/furilo/trackdons/pull/57).
+* Now you can [add a new project while creating a donation](https://github.com/furilo/trackdons/pull/49). 
+* We start to [support different currencies](https://github.com/furilo/trackdons/pull/48). For the moment we allow $ and €
+* We added a [Markdown parser](https://github.com/furilo/trackdons/pull/47) so you can easily format the comments you do for your donations, as well as projects description. 
+
+And some other little things. What's next? Start inviting first outside users, start working on the design for the [projects page](https://github.com/furilo/trackdons/issues/15), so you can browse projects from different themes, countries, etc. And giving some love to the [Project page](https://github.com/furilo/trackdons/issues/29).
+
 ### 2014-12-07
 
 * Fernando starts his contributions with [#46 Housecleaning](https://github.com/furilo/trackdons/pull/46) and finishing [#45 Mina deploy](https://github.com/furilo/trackdons/pull/45) started by Álvaro: we have a nascent production environment and the first real donation is recorded: http://en.trackdons.org/donations/1
