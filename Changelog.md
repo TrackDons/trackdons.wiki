@@ -1,5 +1,17 @@
 Weekly notes of project's activity. To consume along [[Roadmap]]
 
+### 2015-01-11
+
+* Small things this week! We invited our first outside user, who has provided interesting feedback, albeit he hasn't tracked a lot of things. We'll be inviting more users this week.
+* We [enabled Rollbar notifications](https://github.com/furilo/trackdons/pull/62) to be aware of problems; [upgraded to the recent Rails 4.2](https://github.com/furilo/trackdons/pull/68); and have started [adding proper title pages and metas](https://github.com/furilo/trackdons/pull/65).
+* @ferblape has added the last touches to the [production environment](https://github.com/furilo/trackdons/issues/25), so we are almost ready to open our doors.
+* We created [this small survey](https://www.cognitoforms.com/TrackDons/DonationHabits) to gather some info; the main insight so far is that more people than anticipated is saying that they wouldn't share their donations with their friends (ouch! ;)
+* We have changed the order in which donations appear: before we ordered by donation tracking date, now we order by the date of the actual donation. Lets see how it feels. And we also show donation's date.
+* We have been working on some sketches: [of the projects page](https://github.com/furilo/trackdons/issues/15), and about [donation tracking](https://github.com/furilo/trackdons/issues/67).
+
+You can check the [Pulse page](https://github.com/furilo/trackdons/pulse) to see what happened during last days.
+
+
 ### 2015-01-04
 
 * Almost a month without updates, sorry ;) Lets start the new year properly! 
