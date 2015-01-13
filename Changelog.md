@@ -8,6 +8,11 @@ Weekly notes of project's activity. To consume along [[Roadmap]]
 * We created [this small survey](https://www.cognitoforms.com/TrackDons/DonationHabits) to gather some info; the main insight so far is that more people than anticipated is saying that they wouldn't share their donations with their friends (ouch! ;)
 * We have changed the order in which donations appear: before we ordered by donation tracking date, now we order by the date of the actual donation. Lets see how it feels. And we also show donation's date.
 * We have been working on some sketches: [of the projects page](https://github.com/furilo/trackdons/issues/15), and about [donation tracking](https://github.com/furilo/trackdons/issues/67).
+* We are [starting to discuss a little bit about issues organization](https://github.com/furilo/trackdons/issues/69); a test to start exploring how we should try to organize what things should be worked on. 
+
+Some things pending: 
+* More content about what is this project, how we want to organize it, future organization forms that the project might adopt; the donation economy...
+* A roadmap - Do we want/need a roadmap?
 
 You can check the [Pulse page](https://github.com/furilo/trackdons/pulse) to see what happened during last days.
 
