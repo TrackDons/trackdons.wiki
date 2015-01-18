@@ -19,8 +19,7 @@ Some principles that will help guide design, UX and implementation decisions.
 * Browse projects per category: NGOs, Software, Crowdfundings...
 * Projects: 
   * Allow listing the issues the project works for. Allow users to upvote issues, follow them, discover projects which works towards them.
-  * Allow a user to add a project to his wishlist
-    * Follow project, related with next point:
+  * Allow a user to follow project/add a project to his wishlist
     * "will donate later" -> allow to set up an email/calendar/tweet reminder (tweet reminder: will autotweet something that will put public pressure on you, ie: "I promised myself to donate to Wikipedia. Lets do it now. Do you join me?")
     * Let friends see the wishlist; give a birthday present which is a donation; match donations...
 * Donations: 
