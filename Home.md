@@ -4,11 +4,21 @@ See [[Changelog]] for weekly updates.
 
 ### Communication forms
 
-ToDo
+- Mailing list: to receive project updates: https://groups.io/org/groupsio/trackdons-dev
+- GitHub Issues: to discuss everything. 
 
 ### How to contribute
 
 ToDo
+
+- Feedback
+- Ideas
+- Design
+- Code
+- Translations
+
+Anything else?
+
 
 ### Who "owns" TrackDons? 
 
