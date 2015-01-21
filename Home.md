@@ -2,6 +2,16 @@ This site is a great-work-in-progress. Here are some notes about ideas, directio
 
 See [[Changelog]] for weekly updates.
 
+### Communication forms
+
+ToDo
+
+### How to contribute
+
+ToDo
+
+### Who owns TrackDons? 
+
 ### What type of projects might be tracked in TrackDons? 
 
 * Projects that contribute to the greater good (ie. a NGO doing humanitarian good, Wikipedia...)
