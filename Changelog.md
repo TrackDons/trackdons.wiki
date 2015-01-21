@@ -1,5 +1,16 @@
 Weekly notes of project's activity. To consume along [[Roadmap]]
 
+### 2015-01-19
+
+* We started to use some [issue labelling conventions](https://github.com/furilo/trackdons/issues/69) to give visibility to things we consider have more priority, are ready to discuss, to work on, etc. This is a starting point (much more left to do) to help newcomers to start taking issues and collaborating (well, first of all we need newcomers!)
+* Preparing to the first invite-release, [inviters are notified when their invitees redeem their invitations](https://github.com/furilo/trackdons/pull/70). Hope this feature is much used soon!
+* A [idea was proposed to allow projects outline what issues they are working for](https://github.com/furilo/trackdons/issues/72), so people can understand better what an organization does, and they can mark what issues they are interested in.
+* We seem to like the [donation UI tracking improvements](https://github.com/furilo/trackdons/issues/67), they are ready to be converted to HTML and implemented (although maybe its not the most priority - this just serves me to include the link to the [things marked with most priority](https://github.com/furilo/trackdons/labels/%E2%98%85%E2%98%85%E2%98%85))
+* We have changed the URL scheme to get rid of the subdomain (because if not we would have need to purchase several SSL certificates or a expensive one that supports subdomains. Btw, we are going to make all traffic SSL), and we have finally completed the spanish translation.
+
+We have pending the same things from last week, so we won't add more. 
+
+
 ### 2015-01-11
 
 * Small things this week! We invited our first outside user, who has provided interesting feedback, albeit he hasn't tracked a lot of things. We'll be inviting more users this week.
