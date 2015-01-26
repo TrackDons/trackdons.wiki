@@ -26,6 +26,7 @@ ToDo
 
 * Projects that contribute to the greater good (ie. a NGO doing humanitarian good, Wikipedia...)
 * Projects that support the economic freedom of individuals 
+* ... WIP
 
 ### Project meta-principles
 
@@ -33,6 +34,7 @@ Some principles that will help guide design, UX and implementation decisions.
 
 * **Independence**: no dependencies towards commercial entities (software, login providers...). 
 * **Openness**: code and data will be open and accesible and reusable. 
+* ... WIP
 
 ### UX ideas
 
