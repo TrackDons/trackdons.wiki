@@ -9,15 +9,13 @@ See [[Changelog]] for weekly updates.
 
 ### How to contribute
 
-ToDo
+We are open to contributions, from feedback and ideas, to design, code and translations. Here you have links to the issues for each category. So if you are a designer and want to contribute, just browse the corresponding issues and jump in:
 
-- Feedback
-- Ideas
-- Design
-- Code
-- Translations
-
-Anything else?
+- [Feedback](https://github.com/furilo/trackdons/labels/1%20-%20Gathering%20feedback)
+- [Ideas for the future](https://github.com/furilo/trackdons/labels/Future%20ideas)
+- [Design](https://github.com/furilo/trackdons/labels/Design)
+- [Code](https://github.com/furilo/trackdons/labels/Code)
+- [Translations](https://github.com/furilo/trackdons/labels/Translations)
 
 
 ### Who "owns" TrackDons? 
