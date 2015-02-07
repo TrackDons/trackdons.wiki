@@ -15,7 +15,7 @@ We are open to contributions, from feedback and ideas, to design, code and trans
 - [Ideas for the future](https://github.com/furilo/trackdons/labels/Future%20ideas)
 - [Design](https://github.com/furilo/trackdons/labels/Design)
 - [Code](https://github.com/furilo/trackdons/labels/Code)
-- [Translations](https://github.com/furilo/trackdons/labels/Translations)
+- [Translations](https://github.com/furilo/trackdons/labels/Translations) (also check [Contribute your language](https://github.com/furilo/trackdons/wiki/Contribute-your-language) page)
 
 
 ### Who "owns" TrackDons? 
