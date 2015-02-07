@@ -7,7 +7,7 @@ Locales supported right now are:
 
 ## Previous considerations
 
-We follow the same workflow as [described here](https://guides.github.com/introduction/flow/), so you can read it first to understand if you are not familiar with Git.
+We follow the same workflow as [described here](https://guides.github.com/introduction/flow/), so you can read it first if you are not familiar with Git, or the Git common workflows.
 
 We use I18n standard to localize the application. You can read the guide [Rails Internationalization (I18n) API](http://guides.rubyonrails.org/i18n.html) for a deep introduction to the topic.
 
