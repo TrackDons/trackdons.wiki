@@ -1,6 +1,19 @@
 Weekly notes of project's activity. To consume along [[Roadmap]]
 
-### 2015-01-19
+### 2015-02-09
+
+A couple of weeks without updates. We'll have to start recruiting more weekly-updates-writers! These are the highlights:
+
+* We removed the password protection for accessing the site, and started inviting some users. So that marks the first of -hopefully- many more launches.
+* We [created categories to classify and browse projects](https://github.com/TrackDons/trackdons/pull/75). So far the categorization (elegantly stolen from globalgiving.org) seems to be working fine. 
+* We have set up the [base to have recurring donations](https://github.com/TrackDons/trackdons/pull/82). [UI comming soon](https://github.com/TrackDons/trackdons/issues/67). And with this we give a warn welcome to [Buti](https://github.com/nobuti)
+* The same goes for [Ale](https://github.com/bomberstudios), who offered to design a [logo for the project](https://github.com/bomberstudios). 
+* A [first version of histograms](https://github.com/TrackDons/trackdons/pull/79) for user donations
+* And we have finally written the page of [how to contribute a new language](https://github.com/TrackDons/trackdons/wiki/Contribute-your-language). 
+
+Some discussions going on... [you are invited to jump in](https://github.com/TrackDons/trackdons/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc). 
+
+### 2015-01-18
 
 * We started to use some [issue labelling conventions](https://github.com/furilo/trackdons/issues/69) to give visibility to things we consider have more priority, are ready to discuss, to work on, etc. This is a starting point (much more left to do) to help newcomers to start taking issues and collaborating (well, first of all we need newcomers!)
 * Preparing to the first invite-release, [inviters are notified when their invitees redeem their invitations](https://github.com/furilo/trackdons/pull/70). Hope this feature is much used soon!
