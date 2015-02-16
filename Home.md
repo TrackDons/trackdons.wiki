@@ -20,7 +20,7 @@ We are open to contributions, from feedback and ideas, to design, code and trans
 
 ### Who "owns" TrackDons? 
 
-ToDo
+For the moment, checkout the about page: http://trackdons.org/en/about
 
 ### What type of projects might be tracked in TrackDons? 
 
